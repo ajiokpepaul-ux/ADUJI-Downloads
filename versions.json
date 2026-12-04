@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "project": "ADUJI",
+  "archiveStatus": "assets_pending_public_upload",
+  "releases": [
+    {
+      "version": "3.4.0",
+      "tag": "v3.4.0-rc.1",
+      "channel": "release-candidate",
+      "tv": {
+        "file": "ADUJI-TV-3.4.0-release.apk",
+        "bytes": 2264884,
+        "sha256": "bd7ac71a7a8a67b091d0948c082120cab89b500e3560e09b47b77cfad78e5e50",
+        "publicUrl": null
+      },
+      "connect": {
+        "version": "1.1.0",
+        "file": "ADUJI-Connect-1.1.0-release.apk",
+        "bytes": 1982409,
+        "sha256": "88657db53f1196a61b233f3a76ccabc812a381ffcf24683f7a58302f81327ff4",
+        "publicUrl": null
+      },
+      "sourceBuild": "ADUJI-EPIC CI artifact from 2026-11-29"
+    },
+    {
+      "version": "3.3.0",
+      "tag": null,
+      "channel": "stable-build",
+      "tv": {
+        "file": "ADUJI-TV-3.3.0-release.apk",
+        "bytes": 2255961,
+        "sha256": "71d53db1c4136c9b5997bda9d7a29a4132fb9409cdfc60d4f7892dd570fb03fa",
+        "publicUrl": null
+      },
+      "connect": {
+        "version": "1.1.0-build",
+        "file": "ADUJI-Connect-1.1.0-3.3-build.apk",
+        "bytes": 1975917,
+        "sha256": "1a4ff336bf2180eb476d3cd14d05b0769eae56d1795c1b293fe6428808797a90",
+        "publicUrl": null
+      },
+      "sourceBuild": "ADUJI-EPIC CI artifact"
+    }
+  ]
+}
